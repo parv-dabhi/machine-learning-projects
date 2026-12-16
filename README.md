@@ -80,6 +80,10 @@ The project visualizes:
 - Predicted house prices
 - Regression line
 
+## Results
+
+![Linear Regression Results](images/linear-regression-result.png)
+
 ## Author
 
 **Parv Dabhi**
