@@ -1,93 +1,45 @@
-# Linear Regression From Scratch
+# Machine Learning Projects
 
-## Project Overview
+A collection of practical, end-to-end Machine Learning projects focused on solving real-world business problems using Python, NumPy, Pandas, Scikit-learn, and data visualization.
 
-This project implements a Linear Regression model from scratch using Python and NumPy.
+## Projects
 
-The model predicts house prices based on house area (square feet).
+### 1. Linear Regression From Scratch
+- **Problem:** Predict house prices using housing data.
+- **Approach:** Implemented Linear Regression from scratch using Python and NumPy.
+- **Key Concepts:** Gradient Descent, Cost Function, Model Evaluation.
+- **Project Folder:** `linear-regression-from-scratch/`
 
-## Technologies Used
+### 2. Customer Churn Prediction & Retention Intelligence System
+- **Problem:** Predict customer churn and identify customers who may leave a service.
+- **Approach:** Built and evaluated Machine Learning models and developed customer risk and retention insights.
+- **Key Concepts:** Classification, Feature Engineering, Model Evaluation, Customer Risk Analysis.
+- **Project Folder:** `customer-churn-prediction/`
 
-- Python
-- NumPy
-- Matplotlib
-
-## Project Structure
+## Repository Structure
 
 ```text
-linear-regression-from-scratch/
-│
-├── data/
-│   └── house_data.csv
-│
-├── src/
-│   ├── load_data.py
-│   ├── linear_regression.py
-│   ├── train.py
-│   ├── evaluate.py
-│   └── visualize.py
-│
-├── requirements.txt
-├── .gitignore
+machine-learning-projects/
+├── linear-regression-from-scratch/
+├── customer-churn-prediction/
 └── README.md
 ```
 
-## Machine Learning Concepts
+## Technologies Used
+- Python
+- NumPy
+- Pandas
+- Scikit-learn
+- Matplotlib
+- Seaborn
+- Git & GitHub
 
-- Linear Regression
-- Gradient Descent
-- Feature Scaling
-- Model Training
-- Model Prediction
-- Mean Absolute Error (MAE)
+## Objective
 
-## Installation
-
-**Step 1:** Clone the repository.
-
-**Step 2:** Install the required libraries.
-
-```bash
-pip install -r requirements.txt
-```
-
-## Run the Project
-
-Run this command in your terminal:
-
-```bash
-python src/train.py
-```
-
-## Dataset
-
-The dataset contains house areas and their corresponding prices.
-
-- **Input Feature:** House Area (sqft)
-- **Target Variable:** House Price (Lakh)
-
-Note: This is a synthetic dataset created for educational purposes.
-
-## Model Evaluation
-
-The model is evaluated using **Mean Absolute Error (MAE)**.
-
-## Visualization
-
-The project visualizes:
-
-- Actual house prices
-- Predicted house prices
-- Regression line
-
-## Results
-
-![Linear Regression Results](images/linear-regression-result.png)
+To develop practical Machine Learning solutions that demonstrate technical skills, analytical thinking, model evaluation, and real-world problem-solving.
 
 ## Author
 
 **Parv Dabhi**
 
-## Project Status
-
-Completed - Initial Version
+Aspiring AI/ML Engineer | Machine Learning | Deep Learning | Generative AI
