@@ -1,0 +1,10 @@
+Total customers analyzed: 30000
+High risk customers: 2560 (8.53%)
+Medium risk customers: 8508 (28.36%)
+Low risk customers: 18932 (63.11%)
+
+Business Recommendations:
+1. Review high-risk cases for additional assessment.
+2. Monitor medium-risk customers regularly.
+3. Maintain routine monitoring for low-risk customers.
+4. Validate model predictions before making credit decisions.
