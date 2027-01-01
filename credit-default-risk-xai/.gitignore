@@ -20,7 +20,7 @@ Thumbs.db
 # Temporary Files
 *.log
 
-data/*.csv
+# data/*.csv
 
 # Python temporary files
 __pycache__/
